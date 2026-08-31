@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="styles.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Encrypt Result</title>
+        <script type="module" src="/enc_result.js" defer></script>
+        <script src="https://kit.fontawesome.com/3e05cca690.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <main class="container">
+            <div class="res">
+                <div class="algorithm_selector_tab">
+                    <div class="enc_algo_button">Encryption</div>
+                </div>
+                <hr class="enc_hr">
+                <div class="hybrid_tab_content">
+                    <h1>AES-RSA Hybrid Encryption Result</h1>
+                    <p>Encrypted: <span class="hl-e"><b id="result-filename"></b></span></p>
+                    <small>Encrypted file is saved on <span class="hl-e">Encrypted</span> folder in app's directory.</small>
+                    <div class="table-container">
+                        <table>
+                            <tr>
+                                <th class="enc-header">Operation</th>
+                                <th class="enc-header">Time Taken</th>
+                            </tr>
+                            <tr>
+                                <td>Key generation</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Audio file encryption (AES-256 bit-GCM)</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Key encryption (RSA)</td>
+                                <td></td>
+                            </tr>
+                            <tr class="enc-last">
+                                <td>Total time taken</td>
+                                <td></td>
+                            </tr>
+                        </table>
+                    </div>
+                
+                    <div class="btn-container">
+                        <a href="decrypt.html">
+                            <button class="decrypt">
+                                <i class="fa-solid fa-lock-open"></i>To decryption
+                            </button>
+                        </a>
+                        <a href="menu.html">
+                            <button class="back">
+                                <i class="fa-solid fa-house"></i>To Home
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

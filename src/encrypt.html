@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="styles.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Encrypt</title>
+        <script type="module" src="/encrypt.js" defer></script>
+        <script src="https://kit.fontawesome.com/3e05cca690.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <main class="container">
+            <div class="back-button-container">
+                <a href="menu.html">
+                    <button class="back">
+                        <i class="fa-solid fa-house"></i>Home
+                    </button>
+                </a>
+            </div>
+            <div class="content">
+                <div class="algorithm_selector_tab">
+                    <div class="enc_algo_button">Encryption</div>
+                </div>
+                <hr class="enc_hr">
+                <div class="hybrid_tab_content">
+                    <h1>AES-RSA Hybrid Encryption</h1>
+                    <p>Select an <span class="hl-e">.mp3</span> file to upload.</p>
+                    <small>This application <span class="hl-e"><b>does not</b></span> accept any other file types.</small>
+                    <div class="enc-file-input-container">
+                        <span class="file-name">No file selected</span>
+                        <label for="file-upload" class="enc-submit">
+                            <i class="fa-solid fa-upload"></i>Upload
+                        </label>
+                        <input id="file-upload" type="file"/>
+                    </div>
+                    <div class="btn-container">
+                        <button class="encrypt">
+                            <i class="fa-solid fa-lock"></i>Encrypt
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

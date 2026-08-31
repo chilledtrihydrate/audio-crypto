@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="styles.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Decrypt</title>
+        <script type="module" src="/decrypt.js" defer></script>
+        <script src="https://kit.fontawesome.com/3e05cca690.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <main class="container">
+            <div class="back-button-container">
+                <a href="menu.html">
+                    <button class="back">
+                        <i class="fa-solid fa-house"></i>Home
+                    </button>
+                </a>
+            </div>
+            <div class="content">
+                <div class="algorithm_selector_tab">
+                    <div class="dec_algo_button">Decryption</div>
+                </div>
+                <hr class="dec_hr">
+                <div class="hybrid_tab_content">
+                    <h1>AES-RSA Hybrid Decryption</h1>
+                    <p>Select <span class="hl-d">.mp3</span> file from directory to decrypt.</p>
+                    <small><span class="hl-d"><b>Only</b></span> shows files encrypted by this app.</small>
+                    <div id="encrypted-files" class="files-list">
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

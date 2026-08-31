@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu</title>
+    <script type="module" src="/settings.js" defer></script>
+    <script src="https://kit.fontawesome.com/3e05cca690.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <main class="container">
+            <div class="back-button-container">
+                <a href="menu.html">
+                    <button class="back">
+                        <i class="fa-solid fa-house"></i>Home
+                    </button>
+                </a>
+            </div>
+
+            <div class="content-main">
+                <h1>Change Master Password</h1>
+                <p style="margin:0;">Upon saving, please store your new <span class="hl-k">master password</span> in a safe place.</p>
+                <p>If <span class="hl-k">master password</span> is lost, there is <b><span class="hl-k">no way</span></b> to recover it.</p>
+                <input type="password" id="old-password-input" class="pwd-input" placeholder="Old password">
+                <br>
+                <input type="password" id="new-password-input" class="pwd-input" placeholder="New password">
+                <div class="btn-container">
+                    <button id="confirm" class="key"><i class="fa-solid fa-key"></i>Confirm</button>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
