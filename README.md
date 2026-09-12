@@ -116,7 +116,7 @@ During decryption, the AES key is recovered using RSA-2048 with Chinese Remainde
 ### Testing Environment
 | Component         | Specification                           |
 | :---------------- | :-------------------------------------- |
-| Operation Systems | Windows 11 10.0 build 226311            |
+| Operation System | Windows 11 10.0 build 226311            |
 | RAM               | 16 GB                                   |
 | Processor         | Intel Core i5-11300H @ 3.10GHz (8 CPUs) |
 | Rust              | 1.92.0                                  |
