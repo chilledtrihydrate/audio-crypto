@@ -114,13 +114,14 @@ During decryption, the AES key is recovered using RSA-2048 with Chinese Remainde
 
 ## Performance Evaluation
 ### Testing Environment
-Component - Specification
-Operation Systems - Windows 11 10.0 build 226311
-RAM - 16 GB
-Processor - Intel Core i5-11300H @ 3.10GHz (8 CPUs)
-Rust - 1.92.0
-Cargo - 1.92.0
-Tauri-CLI - 2.10.0
+| Component         | Specification                           |
+| :---------------- | :-------------------------------------- |
+| Operation Systems | Windows 11 10.0 build 226311            |
+| RAM               | 16 GB                                   |
+| Processor         | Intel Core i5-11300H @ 3.10GHz (8 CPUs) |
+| Rust              | 1.92.0                                  |
+| Cargo             | 1.92.0                                  |
+| Tauri CLI         | 2.10.0                                  |
 
 ### Methodology
 The testing methodology of this research is a non-functional testing with the following metrics:
