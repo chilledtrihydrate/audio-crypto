@@ -112,6 +112,9 @@ In this prototype application, AES-256-GCM is used to encrypt the MP3 audio file
 
 During decryption, the AES key is recovered using RSA-2048 with Chinese Remainder Theorem (CRT) acceleration. The recovered AES key is later used by AES-256-GCM restoring the original audio file.
 
+### Cryptographic Considerations
+RSAES-PKCS1-v1_5 is a standardised RSA encryption scheme, however RSA-OAEP is generally preferred for new RSA encryption designs. This prototype does not claim formal security-proof coverage, implementation-audit coverage, or resistance to attacks such as padding-oracle attacks. Future work should evaluate RSA-OAEP, including defined parameters such as the hash function and mask generation function.
+
 ## Performance Evaluation
 ### Testing Environment
 | Component         | Specification                           |
@@ -186,13 +189,16 @@ $$\text{Throughput} = \frac{\text{Data size (MB)}}{\text{Encryption time (s)}}$$
 This prototype AES-RSA cryptosystem achieved a throughput of 103.18 MB/s for File 1, and 539.99 MB/s for File 20. For File 1, RSA encryption contributed a relatively large proportion of the total execution time compared to the AES algorithm. Asymmetric cryptographic algorithms impose a greater computational load, resulting in lower throughput [^4]. Consequently, File 1 had a lower throughput than File 20. For File 20, the execution time was dominated by AES rather than RSA. Symmetric cryptographic algorithms such as AES provide higher throughput [^5].
 
 ## Future Work and Research Gaps
-This research focused on implementation and performance evaluation of an AES-RSA hybrid audio encryption architecture on an offline desktop prototype application. Key management was outside of the primary scope of the research. Although the application generates a new AES key and RSA key pair for each encryption operation using a kernel-level CSPRNG, comprehensive key management is outside of the scope of the current implementation. The prototype application does not define secure mechanism for key storage, access control, backup, recovery, rotation, revocation, or destruction. Consequently, cryptographic keys remain accessible through the user's file system.
+This research focused on implementation and performance evaluation of an AES-RSA hybrid audio encryption architecture on an offline desktop prototype application. Key management was outside of the primary scope of the research. Although the application generates a new AES key, AES-GCM nonces, and RSA key pair for each encryption operation using a kernel-level CSPRNG, comprehensive key management is outside of the scope of the current implementation. The prototype application does not define secure mechanisms for key storage, access control, backup, recovery, rotation, revocation, or destruction. Consequently, cryptographic keys remain accessible through the user's file system.
 
 Future work should investigate:
 - More secure key storage.
 - Protection against unauthorised local access.
 - Key life cycle management including: generation, use, rotation, backup, recovery, revocation, and destruction.
 - Usability and performance trade-offs between stronger key-management mechanisms.
+- Revised implementation of RSA-OAEP padding scheme with explicitly documented parameters, such as SHA-256 and MGF1-SHA-256 where appropriate.
+
+A more complete design would begin with an explicit threat model and compare possible approaches such as encrypted key containers. The impact of said approach on encryption and decryption performance could be measured alongside their security and usability properties. 
 
 A more complete design would begin with an explicit threat model and compare possible approaches such as encrypted key containers. The impact of said approach on encryption and decryption performance could be measured alongside their security and usability properties. 
 
