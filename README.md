@@ -200,8 +200,6 @@ Future work should investigate:
 
 A more complete design would begin with an explicit threat model and compare possible approaches such as encrypted key containers. The impact of said approach on encryption and decryption performance could be measured alongside their security and usability properties. 
 
-A more complete design would begin with an explicit threat model and compare possible approaches such as encrypted key containers. The impact of said approach on encryption and decryption performance could be measured alongside their security and usability properties. 
-
 [^1]: F. Lopez, J. T. Pappas, and D. Yacubian, “Lopez et al. v. Apple Inc., No. 4:19-cv-04577-JSW,” Motion, United States District Court for the Northern District of California, 2025. [Online]. Available: https://www.classaction.org/media/lopez-et-al-v-apple-inc-motion.pdf
 
 [^2]: M. Efendiev and S. Redzkin, “Rekeying Procedure for Side-Channel Resilient NIST SP 800-90A DRBG Algorithms,” 2026 International Russian Smart Industry Conference (SmartIndustryCon), pp. 831–835, Mar. 2026, doi: 10.1109/smartindustrycon68821.2026.11492994.
