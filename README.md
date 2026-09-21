@@ -36,7 +36,7 @@ This project aims to:
 ### Scope and Limitations
 #### Scope
 - The project is an offline desktop prototype developed in Rust with Tauri as a frontend.
-- The implementation focuses on an AES-RSA hybrid encryption architecture: AES-256-GCM is used to encrypt the audio files, while RSA-2048 is used to encrypt the AES key. RSA decryption uses Chinese Remainder Theorem optimisation.
+- The implementation focuses on an AES-RSA hybrid encryption architecture: AES-256-GCM is used to encrypt the audio files, while RSA-2048 is used to encrypt the AES key. RSA decryption uses CRT-based optimisation provided by the selected Rust cryptographic library.
 - The application accepts uploaded MP3 files and does not perform real-time audio encryption.
 - The evaluation uses 20 researcher-provided text-to-speech audio files, with file sizes ranging from 56 KB to 5,159 KB.
 
@@ -110,7 +110,7 @@ In this prototype application, AES-256-GCM is used to encrypt the MP3 audio file
 
 **Figure 10. Decryption block diagram.**
 
-During decryption, the AES key is recovered using RSA-2048 with Chinese Remainder Theorem (CRT) acceleration. The recovered AES key is later used by AES-256-GCM restoring the original audio file.
+During decryption, the AES key is recovered using the library’s RSA-2048 with CRT-based optimisation. The recovered AES key is later used by AES-256-GCM restoring the original audio file.
 
 ### Cryptographic Considerations
 RSAES-PKCS1-v1_5 is a standardised RSA encryption scheme, however RSA-OAEP is generally preferred for new RSA encryption designs. This prototype does not claim formal security-proof coverage, implementation-audit coverage, or resistance to attacks such as padding-oracle attacks. Future work should evaluate RSA-OAEP, including defined parameters such as the hash function and mask generation function.
