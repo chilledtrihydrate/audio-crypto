@@ -44,7 +44,7 @@ This project aims to:
 - This research focuses on algorithmic implementation and performance analysis, not a formal security proof, implementation audit, or comprehensive key-management study.
 - The results reflect a small, controlled dataset of text-to-speech MP3 files, and may not generalise to other audio types, formats, or larger files.
 - The evaluation concerns offline file encryption and does not assess streaming, real-time processing, networked environment, or cloud storage.
-- Variability analysis is done towards the smallest and largest file 
+- Variability analysis is done towards the smallest and largest file.
 
 ### Demo Screenshots
 This section shows the prototype application's interfaces, as well as the application's flow.
