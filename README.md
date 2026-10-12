@@ -1,4 +1,6 @@
 # audio-crypto
+> The cryptography algorithm implementations are the author's own work, adapted from a previous independent project titled [text-crypto](https://github.com/chilledtrihydrate/text-crypto). AI assistance was used for UI-related functions such as listing encrypted files, serving audio files, and master password mechanism. The decision to omit a "forget password" recovery option, based on KeePass 2's design, was the author's own decision. UI design is also entirely the author's work.
+
 ## Table of Contents
   - [Overview](#overview)
     - [Motivation](#motivation)
